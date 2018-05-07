@@ -14,7 +14,8 @@ From SORA Github
 * run_BB_SORA.sh
 
 Other
-* Raw reads (http://camda2018.bioinf.jku.at/doku.php/contest_dataset#metasub_forensics_challenge)
+* Raw reads 
+  * An example dataset can be downloaded from the MetaSUB Forensics Challenge for CAMDA 2018 [here](http://camda2018.bioinf.jku.at/doku.php/contest_dataset#metasub_forensics_challenge)
 
 
 After installing the above software requirements and downloading the required files in a directory you're almost ready to start the analysis. Just need to edit the shell script file to update the directory locations for your data.
