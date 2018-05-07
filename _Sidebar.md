@@ -1,4 +1,4 @@
-# My menu
+# Menu
 * [Home][home]
 * [Usage][usage]
 
