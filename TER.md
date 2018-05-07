@@ -1,6 +1,6 @@
 # Transitive Edge Reduction 
 
-Transitive Edge Reduction (TRE) is a tool that can be used to remove redudant edges. In order to properly use this module you need to install the dependencies. The README in the main SORA directory describes what is needed.
+Transitive Edge Reduction (TER) is a tool that can be used to remove redundant edges. In order to properly use this module you need to install the dependencies. The README in the main SORA directory describes what is needed.
 
 ## Build TER
 The first step is building the package. This process is completed by sbt. Starting in the main SORA directory move to the 'TransitiveEdgeReduction' on the command line.
